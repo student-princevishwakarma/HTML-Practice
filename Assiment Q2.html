@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assiment</title>
+</head>
+<body>
+    <form action="/action">
+        <div>
+            <label for="name">Name: </label>
+            <input type="text" name="name" id="name">
+        </div>
+        <div>
+            <label>Sex: </label>
+            <input type="radio" name="sex" id="male" value="m">
+            <label for="male">Male</label>
+            <input type="radio" name="sex" id="female" value="f">
+            <label for="female">Female</label>
+        </div>
+        <div>
+            <label for="country">country: </label>
+            <select name="country" id="country">
+                <option >Select an option</option>
+                <option value="Ind">India</option>
+                <option value="Usa">USA</option>
+                <option value="rus">Rusia</option>
+            </select>
+        </div>
+        <div>
+            <label for="mss">Massage:</label>
+            <br>
+            <textarea name="mss" id="mss" rows="3" cols="30"></textarea>
+        </div>
+        <div>
+            <input type="checkbox" name="sub" id="sub">
+            <label for="sub"> Subscribe?</label>
+        </div>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
